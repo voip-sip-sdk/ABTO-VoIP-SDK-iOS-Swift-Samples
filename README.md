@@ -5,7 +5,7 @@ This repository is contains Swift samples with different integrations.
 
 ## Getting Started
 
-These instructions will help you to configure ABTO VoIP SDK for Swift using CocoaPods.
+These instructions will help you to configure ABTO VoIP SDK using CocoaPods.
 
 ### Prerequisites
 
@@ -14,19 +14,19 @@ CocoaPods
 ### Podfile setup
 
 ```
-# Minimal supported version is 12.0
-platform :ios, '12.0'
+# Minimal supported version is 15.0
+platform :ios, '15.0'
 
 # include all required sources in addition to ABTO one
 source 'https://github.com/artsy/Specs.git'
 source 'https://github.com/CocoaPods/Specs.git'
-source 'https://github.com/voip-sip-sdk/ABTO-VoIP-SDK-for-iOS-Swift.git'
+source 'https://github.com/voip-sip-sdk/ABTO-VoIP-SDK-for-iOS.git'
 ```
 
 In all targets that should use ABTO VoIP SDK for Swift include approriate pod via:
 
 ```
-pod 'AbtoVoipSDKSwift', '~> 2.0.0'
+pod 'AbtoVoipSDK', '~> 2.0.0'
 ```
 
 Version 2.0.0 here is used as example
@@ -39,9 +39,9 @@ Version 2.0.0 here is used as example
 
 ### SDK usage
 
-To use ABTO VoIP SDK for Swift classes and methods import library via:
+To use ABTO VoIP SDK in Swift import library via:
 
-```import AbtoVoipSDKSwift```
+```import AbtoVoipSDK```
 
 Additionally developer need to setup license information required by SDK to operate.
 This information must be provided before initialize method is called. There are 2 static properties in `AbtoPhoneConfig` class to set it up:
